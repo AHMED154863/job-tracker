@@ -3,7 +3,7 @@
 A small job-application tracker: log every application, see where each one stands, keep notes per application.
 Built as a full-stack exercise: Next.js App Router, React, TypeScript and Postgres, with plain SQL instead of an ORM.
 
-- Live: LIVE_URL_PLACEHOLDER
+- Live: https://job-tracker-ahmed-zakaria2.vercel.app
 - Stack: Next.js 16 (App Router), React 19, TypeScript, Postgres 16, `pg`, Vitest
 
 ![Dashboard](docs/screenshot.png)
