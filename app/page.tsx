@@ -72,17 +72,17 @@ export default async function DashboardPage({ searchParams }: { searchParams: Pr
             <tbody>
               {applications.map((application) => (
                 <tr key={application.id}>
-                  <td className="strong">{application.company}</td>
-                  <td>
+                  <td className="strong" data-label="Company">{application.company}</td>
+                  <td data-label="Role">
                     <Link href={`/applications/${application.id}`} className="row-link">
                       {application.role_title}
                     </Link>
                   </td>
-                  <td>
+                  <td data-label="Status">
                     <StatusBadge status={application.status} />
                   </td>
-                  <td className="muted">{formatDate(application.applied_on)}</td>
-                  <td className="num">{application.note_count}</td>
+                  <td className="muted" data-label="Applied">{formatDate(application.applied_on)}</td>
+                  <td className="num" data-label="Notes">{application.note_count}</td>
                 </tr>
               ))}
             </tbody>
