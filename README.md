@@ -122,4 +122,4 @@ The unique index on `lower(name)` makes the conflict target work, so "Cedar Labs
 
 ## Deploy
 
-Deployed on Vercel with a Neon Postgres database. Set `DATABASE_URL` in the project's environment variables, then run `npm run db:migrate` and `npm run db:seed` against it once.
+Deployed on Vercel with a Neon Postgres database. `DATABASE_URL` is set in the project's environment variables; the schema and sample data were loaded once with `npm run db:migrate` and `npm run db:seed`. Pushes to `main` deploy automatically.
